@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light dark;
+}
+
+.site-note-button {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 600 20px/1 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  z-index: 2147483647;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s ease;
+}
+
+.site-note-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.site-note-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.site-note-button svg {
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+
+.note-count-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #dc3545;
+  color: #fff;
+  font: 700 12px/18px ui-sans-serif, system-ui;
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  border-radius: 9px;
+}
